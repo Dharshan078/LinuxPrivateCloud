@@ -112,5 +112,5 @@ The Fix: I successfully configured qBittorrent to use Port 8081 so Nextcloud cou
 
 What happened: Immich is a beast. If you turn on "Machine Learning" (Face Recognition) on a 4GB laptop, it can crash the server.
 
-The Fix: You made a conscious Architectural Decision to keep ML disabled (or managed) to ensure system stability for Jellyfin streaming.
+The Fix: I made a conscious Architectural Decision to keep ML disabled (or managed) to ensure system stability for Jellyfin streaming.
 
