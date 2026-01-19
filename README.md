@@ -20,7 +20,7 @@ This project wasn't just about saving money; it was a deep dive into **Linux Ker
 
 | Service | Technology Used | Replaces | Status |
 | :--- | :--- | :--- | :--- |
-| **OS Layer** | Debian 13 (Bookworm) | Windows 11 | ✅ |
+| **OS Layer** | Debian 13 (Bookworm) | Windows 10 | ✅ |
 | **Orchestration** | Docker + CasaOS | Manual Installs | ✅ |
 | **Media Streaming** | **Jellyfin** (w/ Intel QSV) | Netflix/Prime | ✅ |
 | **Photo Backup** | **Immich** | Google Photos | ✅ |
