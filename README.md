@@ -36,6 +36,16 @@ This project wasn't just about saving money; it was a deep dive into **Linux Ker
 * **GPU:** Intel HD Graphics 620 (Kaby Lake)
 * **Storage:** 2TB Internal SSD
 
+## Some Pics of the Phoenix Project
+* Jellyfin Streaming F1
+![Jellyfin Streaming F1](F1_Jellyfin.jpg)
+* Intel GPU Utilization
+![Intel GPU Utilization](iGPU_Utilization.png)
+* CasaOS Dashboard
+![CasaOS Dashboard](casaOSDashboard.png)
+* Server
+![Server Pic](Server.jpg)
+
 ## 🚀 Key Engineering Challenges Solved
 
 ### 1. The "Ghost Folder" Issue (Volume Mapping)
