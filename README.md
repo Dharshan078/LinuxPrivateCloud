@@ -31,7 +31,7 @@ This project wasn't just about saving money; it was a deep dive into **Linux Ker
 ---
 
 ## 💻 The Hardware (The "Underdog")
-* **Device:** HP Laptop (Intel Core i3-7020U @ 2.30GHz)
+* **Device:** Lenovo Laptop (Intel Core i3-7020U @ 2.30GHz)
 * **RAM:** 4GB DDR4 (Optimized to run at ~40% idle load)
 * **GPU:** Intel HD Graphics 620 (Kaby Lake)
 * **Storage:** 2TB Internal SSD
